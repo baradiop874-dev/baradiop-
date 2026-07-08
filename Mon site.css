@@ -1,0 +1,29 @@
+p{
+    text-align: center;
+    font-weight: bold;
+    color: #000;
+}
+body{font-size: large;
+    background-color: darkgreen;
+    font-weight: bold;
+
+}
+header{color: #000;
+    background-image: -moz-element(image);
+    direction: ltr;
+    flex-direction: column;
+
+}
+main{
+    size: 0cqi;
+    font-size: large;
+    font-weight: bold;
+}
+nav{
+    flex-direction: column;
+}
+footer{color: aquamarine;
+    text-decoration-color: blueviolet;
+    flex-direction: column;
+
+}
